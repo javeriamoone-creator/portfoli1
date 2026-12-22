@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Calculator</title>
+    <style>
+        /* Reset default margins */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Full screen centered layout with animated background container */
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            overflow: hidden;
+            position: relative;
+            padding: 15px;
+        }
+
+        /* Animated background layer */
+        .bg-math {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .math-symbol {
+            position: absolute;
+            bottom: -50px;
+            color: rgba(170, 230, 210, 0.25);
+            font-weight: bold;
+            user-select: none;
+            animation: floatUp linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Responsive Calculator Container */
+        .formsstyle {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 340px; /* Scales down on phones, stays sleek on desktop */
+            padding: 20px;
+            border-radius: 20px;
+            background-color: rgba(170, 230, 210, 0.92);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        .form {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        /* Display Screen */
+        #answer {
+            width: 100%;
+            height: 65px;
+            border-radius: 12px;
+            background-color: rgb(100, 196, 164);
+            border: 2px solid rgba(255, 255, 255, 0.4);
+            color: #0b3b2c;
+            font-size: 1.8rem;
+            font-weight: bold;
+            text-align: right;
+            padding: 0 15px;
+            outline: none;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.15);
+            margin: 0;
+        }
+
+        /* Grid layout for buttons so they resize evenly */
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        /* Button Styling & Hover Effects */
+        input[type="button"] {
+            width: 100%;
+            height: 55px;
+            border-radius: 12px;
+            background-color: rgb(100, 196, 164);
+            border: none;
+            color: #0b3b2c;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.2s ease;
+        }
+
+        /* Hover effect */
+        input[type="button"]:hover {
+            background-color: rgb(58, 170, 133);
+            color: #ffffff;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Click (active) effect */
+        input[type="button"]:active {
+            transform: translateY(1px);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Make Clear / Equals stand out slightly */
+        .btn-clear {
+            background-color: rgb(230, 110, 110) !important;
+            color: white !important;
+            grid-column: span 3;
+        }
+        .btn-clear:hover {
+            background-color: rgb(210, 75, 75) !important;
+        }
+
+        /* Adjust slightly for very small screens */
+        @media (max-width: 360px) {
+            .formsstyle {
+                padding: 15px;
+            }
+            input[type="button"] {
+                height: 48px;
+                font-size: 1rem;
+            }
+            #answer {
+                height: 55px;
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Animated Background Container -->
+    <div class="bg-math" id="bgMath"></div>
+
+    <!-- Calculator Form -->
+    <div class="formsstyle">
+        <form name="form1" class="form">
+            <input type="text" name="answer" id="answer" readonly>
+
+            <div class="buttons">
+                <input type="button" value="1" onclick="form1.answer.value += '1'">
+                <input type="button" value="2" onclick="form1.answer.value += '2'">
+                <input type="button" value="3" onclick="form1.answer.value += '3'">
+
+                <input type="button" value="4" onclick="form1.answer.value += '4'">
+                <input type="button" value="5" onclick="form1.answer.value += '5'">
+                <input type="button" value="6" onclick="form1.answer.value += '6'">
+
+                <input type="button" value="7" onclick="form1.answer.value += '7'">
+                <input type="button" value="8" onclick="form1.answer.value += '8'">
+                <input type="button" value="9" onclick="form1.answer.value += '9'">
+
+                <input type="button" value="+" onclick="form1.answer.value += '+'">
+                <input type="button" value="0" onclick="form1.answer.value += '0'">
+                <input type="button" value="-" onclick="form1.answer.value += '-'">
+
+                <input type="button" value="*" onclick="form1.answer.value += '*'">
+                <input type="button" value="/" onclick="form1.answer.value += '/'">
+                <input type="button" value="=" onclick="form1.answer.value = eval(form1.answer.value)">
+
+                <input type="button" value="Clear All" class="btn-clear" onclick="form1.answer.value = ''">
+            </div>
+        </form>
+    </div>
+
+    <!-- Script to generate floating numbers and formulas -->
+    <script>
+        const bgMath = document.getElementById('bgMath');
+        const symbols = [
+            '0', '1', '2', '3', '4', '5', '6', '7', '8', '9',
+            '+', '-', '×', '÷', '=', 'π', '√', '∑', '∞', '%',
+            'E=mc²', 'a²+b²=c²', 'x+y', 'f(x)', 'sin θ', 'Δ'
+        ];
+
+        function createMathSymbol() {
+            const el = document.createElement('span');
+            el.classList.add('math-symbol');
+            el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+
+            // Random position, size, and animation speed
+            el.style.left = Math.random() * 100 + 'vw';
+            el.style.fontSize = (Math.random() * 20 + 14) + 'px';
+            el.style.animationDuration = (Math.random() * 10 + 8) + 's';
+            el.style.opacity = Math.random() * 0.5 + 0.15;
+
+            bgMath.appendChild(el);
+
+            // Remove element after animation finishes to keep page fast
+            setTimeout(() => {
+                el.remove();
+            }, 18000);
+        }
+
+        // Create initial batch so background isn't empty on load
+        for (let i = 0; i < 20; i++) {
+            setTimeout(createMathSymbol, i * 250);
+        }
+
+        // Continuously spawn new floating symbols
+        setInterval(createMathSymbol, 500);
+    </script>
+
+</body>
+</html>

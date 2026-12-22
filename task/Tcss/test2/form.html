@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Dinosaurs</title>
+    <link rel="stylesheet" href="style.css">
+
+
+<style>
+    body { margin: 0; font-family: Cambria, Georgia, serif; background-color: #eef6f3; }
+    /* header { 
+        background-color: rgb(3, 83, 73);
+         color: white; text-align: center; padding: 10px; } */
+    header h1 { margin: 5px; font-variant-caps: all-small-caps; }
+    .div2 a { color: white; margin: 0 12px; text-decoration: none; }
+    .div2 a:hover { text-decoration: underline; }
+    nav { padding: 10px; text-align: center; font-size: 22px; }
+
+    section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        padding: 25px;
+    }
+    section img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        background-color: white;
+        padding: 25px;
+        border-top: 6px solid rgb(3, 83, 73);
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    }
+    form h2 { margin: 0 0 2px; text-align: center; }
+    input, select, textarea { padding: 10px; border: 1px solid #aaa; border-radius: 6px; font: inherit; }
+    button { padding: 12px; background-color: rgb(3, 83, 73); color: white; border: none; border-radius: 6px; font-size: 18px; cursor: pointer; }
+    button:hover { background-color: rgb(11, 48, 32); }
+
+    /* @media (max-width: 700px) {
+        section { grid-template-columns: 1fr; }
+    } */
+</style>
+</head>
+<body>
+    <header>
+        <div class="div1"><h1>Dinosaurs</h1></div>
+        <div class="div2">
+            <a href="home.html">HOME</a>
+            <a href="demo.html">MORE</a>
+            <a href="form.html">CONTACT</a>
+        </div>
+    </header>
+    <nav>
+        <p>FOLLOW OUR PAGE FOR NEW DISCOVERIES</p>
+    </nav>
+    <section>
+        <form>
+            <h2>Contact Us</h2>
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            <label for="dino">Favourite dinosaur</label>
+            <select id="dino" name="dino">
+                <option>Tyrannosaurus Rex</option>
+                <option>Triceratops</option>
+                <option>Brachiosaurus</option>
+                <option>Velociraptor</option>
+                <option>Stegosaurus</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+
+        <img src="../test2/images/about 2 small dinon 3.jpg" alt="Dinosaur in a forest">
+    </section>
+</body>
+</html>

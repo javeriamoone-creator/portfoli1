@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .projects{padding:60px 0}
+        .projects:first-of-type{padding-top:80px}
+        .jump{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+        .projects .service-card{height:100%}
+        .project-shot{aspect-ratio:16/9;display:grid;place-items:center;border:2px dashed currentColor;border-radius:10px;opacity:.6;margin-bottom:18px}
+        .project-shot i{margin:0;font-size:2.5rem}
+        section[id]{scroll-margin-top:20px}
+    </style>
+</head>
+<body>
+
+<button class="menu-btn"><i class="bi bi-list"></i></button>
+<div class="overlay"></div>
+
+<aside class="sidebar">
+    <div class="profile">
+        <div class="avatar">YN</div>
+        <h4>Your Name</h4>
+        <span>Software Developer</span>
+    </div>
+    <ul class="side-nav">
+        <li><a class="nav-link" href="index.html"><i class="bi bi-house-door"></i> Home</a></li>
+        <li><a class="nav-link" href="about.html"><i class="bi bi-person"></i> About</a></li>
+        <li><a class="nav-link active" href="portfolio.html"><i class="bi bi-briefcase"></i> Portfolio</a></li>
+        <li><a class="nav-link" href="contact.html"><i class="bi bi-envelope"></i> Contact</a></li>
+    </ul>
+    <div class="social">
+        <a href="#"><i class="bi bi-github"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+    </div>
+    <div class="copy">&copy; 2026 Your Name</div>
+</aside>
+
+<div class="main">
+
+    <section class="projects">
+        <div class="container">
+            <div class="section-title">
+                <h1>My Projects</h1>
+                <p>Choose a category</p>
+            </div>
+            <nav class="jump">
+                <a href="#css" class="btn-main">CSS Websites</a>
+                <a href="#js" class="btn-main">JavaScript Websites</a>
+                <a href="#bootstrap" class="btn-main">Bootstrap Websites</a>
+                <a href="#php" class="btn-main">PHP Work</a>
+            </nav>
+            <span id="typed" hidden></span>
+        </div>
+    </section>
+
+    <!-- CSS WEBSITES -->
+    <section class="projects" id="css">
+        <div class="container">
+            <div class="section-title">
+                <h2>CSS Websites</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="Restaurant Landing Page"> -->
+                        <!-- <div class="project-shot"><i class="bi bi-filetype-css"></i></div> -->
+                         <img src="../portfoli1/task/Tcss/dino web1/webpageimg.png" class="project-img" alt="Clock">
+                        <h4>Dinosourse documentry</h4>
+                        <p>HTML, CSS</p>
+                        <a href="../portfoli1/task/Tcss/dino web1/dinosaurs.html" class="btn-line">View Project</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="Travel Agency Website"> --> 
+                        <!-- <div class="project-shot"><i class="bi bi-filetype-css"></i></div> -->
+                         <img src="../portfoli1/task/Tcss/test2/webpage.png" class="project-img" alt="dino web pafe">
+                        <h4>Dinosourse documentry</h4>
+                        <p>HTML, CSS</p>
+                        <a href="../portfoli1/task/Tcss/test2/home.html" class="btn-line">View Project</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="Personal Blog"> -->
+                        <!-- <div class="project-shot"><i class="bi bi-filetype-css"></i></div> -->
+                         <img src="../portfoli1/task/Tcss/test/sos.html.png" class="project-img" alt="dino web pafe">
+                        <h4>Educational Website</h4>
+                        <p>HTML, CSS</p>
+                        <a href="../portfoli1/task/Tcss/test/sos.html" class="btn-line">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JAVASCRIPT WEBSITES -->
+    <section class="projects" id="js">
+        <div class="container">
+            <div class="section-title">
+                <h2>JavaScript Websites</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="To-Do List App"> -->
+                        <!-- <div class="project-shot"><i class="bi bi-filetype-js"></i></div> -->
+                         <img src="../portfoli1/task/Tjava/calculator.jpeg" class="project-img" alt="Calculator">
+                        <h4>Calculator</h4>
+                        <p>HTML, CSS, JavaScript</p>
+                        <a href="../portfoli1/task/Tjava/calculator.html" class="btn-line">View Project</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="Weather App"> -->
+                        <!-- <div class="project-shot"><i class="bi bi-filetype-js"></i></div> -->
+                         <img src="../portfoli1/task/Tjava/weatherapp.jpeg" class="project-img" alt="Weather App">
+                        <h4>Weather App</h4>
+                        <p>HTML, CSS, JavaScript</p>
+                        <a href="../portfoli1/task/Tjava/weather-app.html" class="btn-line">View Project</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="Quiz Game"> -->
+                        <!-- <div class="project-shot"><i class="bi bi-filetype-js"></i></div> -->
+                         <img src="../portfoli1/task/Tjava/clock.html.png" class="project-img" alt="Clock">
+                        <h4>Clock</h4>
+                        <p>HTML, CSS, JavaScript</p>
+                        <a href="../portfoli1/task/Tjava/galaxy-clock.html" class="btn-line">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOTSTRAP WEBSITES -->
+    <section class="projects" id="bootstrap">
+        <div class="container">
+            <div class="section-title">
+                <h2>Bootstrap Websites</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="Business Website"> -->
+                        <!-- <div class="project-shot"><i class="bi bi-bootstrap"></i></div> -->
+                         <img src="../portfoli1/task/Tbostrap/clothingstore/1webpage.png" class="project-img" alt="Clothing Store">
+                        <h4>Clothing Store</h4>
+                        <p>HTML, Bootstrap 5</p>
+                        <a href="../portfoli1/task/Tbostrap/clothingstore/index.html" class="btn-line">View Project</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="Online Store Front"> -->
+                        <div class="project-shot"><i class="bi bi-bootstrap"></i></div>
+                        <h4>Online Store Front</h4>
+                        <p>HTML, Bootstrap 5</p>
+                        <a href="#" class="btn-line">View Project</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="School Website"> -->
+                        <div class="project-shot"><i class="bi bi-bootstrap"></i></div>
+                        <h4>School Website</h4>
+                        <p>HTML, Bootstrap 5</p>
+                        <a href="#" class="btn-line">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHP WORK -->
+    <section class="projects" id="php">
+        <div class="container">
+            <div class="section-title">
+                <h2>PHP Work</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="Student Management System"> -->
+                        <div class="project-shot"><i class="bi bi-filetype-php"></i></div>
+                        <h4>Student Management System</h4>
+                        <p>PHP, MySQL</p>
+                        <a href="#" class="btn-line">View Project</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="Login and Registration"> -->
+                        <div class="project-shot"><i class="bi bi-filetype-php"></i></div>
+                        <h4>Login and Registration</h4>
+                        <p>PHP, MySQL</p>
+                        <a href="#" class="btn-line">View Project</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-4">
+                    <div class="service-card">
+                        <!-- Replace this box with <img src="images/your-screenshot.jpg" class="img-fluid rounded mb-3" alt="Library Management"> -->
+                        <div class="project-shot"><i class="bi bi-filetype-php"></i></div>
+                        <h4>Library Management</h4>
+                        <p>PHP, MySQL</p>
+                        <a href="#" class="btn-line">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>&copy; 2026 Your Name. All rights reserved.</footer>
+</div>
+
+<button class="to-top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

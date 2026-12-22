@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- my -->
+     
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+ <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+  <link rel="stylesheet" href="C:\Users\DeLL\Desktop\thalwind\style.css">
+<body class="" style="color: rgb(248, 247, 244);">
+   <nav class="navbar navbar-expand-lg bg-body-tertiary navbar-danger bg-info mb-5 ">
+    <div class="container-fluid">
+    <a href="" class="navbar-brand mb-0 h1">
+        <img src="" alt="" class="">
+       CREATIVE DESIGNS
+    </a>
+     <button type="button" 
+     data-bs-toggle="collapse"
+      data-bs-target="#navbarNav" 
+      class="navbar-toggler " 
+      aria-controls="navbarnav"
+      aria-expanded="false"
+      aria-level="Toogle Navegation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <!-- navlinks -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+    <li class="nav-item active">
+        <a href="index.html" class="nav-link   color-black">
+            Home
+        </a>
+
+    </li>
+        <li class="nav-item active">
+        <a href="Newcollection.html" class="nav-link  ">
+            New Collection
+        </a>
+
+    </li>  
+      <!-- <li class="nav-item active">
+        <a href="#" class="nav-link  ">
+            Teens
+        </a>
+
+    </li>   -->
+      <li class="nav-item active">
+        <a href="contact.html" class="nav-link  ">
+            Contact
+        </a>
+
+    </li>
+</ul> 
+</nav> 
+<!-- corosal -->
+ <section>
+    <style>
+        #img1{
+            box-shadow: 6px 60px 40px 20px slategray ;
+        }
+    </style>
+ 
+<div id="carouselExampleDark" class="carousel carousel-dark corousel-wight slide mb-5 m-5 mt-5" >
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <!-- corusal part -->
+  <div class="carousel-inner">
+    <div class="carousel-item active " data-bs-interval="10000">
+      
+      <img src="images/download (31).jfif" width="35%" height="530px" class="d-block  m-auto box-shadow bo" alt="..." id="img1">
+      
+      <div class="carousel-caption d-none d-md-block">
+        <h5>First slide label</h5>
+        <p>Some representative placeholder content for the first slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="images/download (30).jfif" width="35%" height="530px" class="d-block m-auto" alt="..."id="img1">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Second slide label</h5>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/download (25).jfif" width="35%" height="530px" class="d-block m-auto" alt="..."id="img1">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Third slide label</h5>
+        <p>Some representative placeholder content for the third slide.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+   
+ </section>
+ <br>
+  <!-- divfor label -->
+   
+   <style>
+    .container{
+      height: 50px;
+      position: absolute;
+      top: 600px;
+    }
+    #img{
+      width: 30px;
+      height: 30px;
+      animation: mymove 5s infinite;
+    }
+    @keyframes mymove {
+  60% {transform: rotate(180deg);}
+}
+  
+   </style>
+  
+   <div class="container w-full d-block  bg-info mb-5 mt-5" style="margin-left: 100px;">
+    <!-- leftside wheel -->
+    <img src="images/wheel2.png  " id="img" style=" width: 30px; height: 30px; position: absolute; left: 97%" alt="">
+    <img src="images/wheel2.png " id="img" style=" width: 29px; height: 29px; position: absolute; left: 95% ;bottom: 3%;" alt="">
+     <!-- right side wheel -->
+     <img src="images/wheel2.png  " id="img" style=" width: 30px; height: 30px; position: absolute; left: 2.3%" alt="">
+    <img src="images/wheel2.png " id="img" style=" width: 29px; height: 29px; position: absolute; left: 0.3% ;bottom: 3%;" alt="">
+    <!-- center icons -->
+    <img src="images/shoping cart1.png" id="img" style=" width: 35px; height: 35px; position: absolute; left: 44.0% ;bottom: 2.5%;" alt="">
+    <img src="images/%25off.png" id="img" style=" width: 35px; height: 35px; position: absolute; left: 49.0% ;bottom: 1.3%;" alt="">
+    <img src="images/shoping cart1.png" id="img" style=" width: 35px; height: 35px; position: absolute; left: 53.0% ;bottom: 2.5%;" alt="">
+   
+   </div>
+
+  <!-- divfor label -->
+ <aside m-5>
+  
+  <!-- card -->
+   <br>
+   <style>
+.col{
+  /* width: 200px;
+  height: 250px; */
+  /* perspective: 600px; */
+}
+
+.card {
+  width: 90%;
+  height: 100%;
+  
+  
+  transition: transform 1s;
+  transform-style: preserve-3d;
+}
+
+.col:hover .card {
+  transform: rotateY(180deg);
+  transform: scale(1.1);
+ opacity: 0.5;
+}
+.card-img-top:hover{
+  offset: ;
+}
+.card-body{
+opacity:0;
+}
+.card-body:hover{
+  transform: none;
+opacity:1;
+}
+.card-img-top{overflow-x: hidden;
+width: 100%;
+height:500px;
+}
+
+
+</style>
+  
+<!-- cards -->
+<div class="row row-cols-1 row-cols-4 m-5  justify-content-center justify-items-center justify-content-space-evenly ">
+  <div class="col col-1.8 ">
+    <div class="card  d-flex justify-center justify-center justify-center "  >
+      <img src="images/download (29).jfif" class="card-img-top " > 
+    <div class="card-body card-img-overlay px-4 py-5 ms-3 mt-5">
+       <h1 class="card-title text-info ms-5 me-3 mt-5 mb-5">30 % 0ff </h1> 
+       <button class="card-text btn btn-info btn-lg  d-flex justify-center justify-items-center ms-5 me-1 mt-5 mb-5  ">Order now</button>
+      </div>
+  </div>
+  </div>
+
+<div class="col col-1.8">
+  <div class="card   d-flex justify-center justify-center justify-center ">
+    <img src="images/download (19).jfif" alt="" class="card-img-top">
+    <div class="card-body card-img-overlay   px-4 py-5 ms-3 mt-5">
+        <h1 class="card-title text-info ms-5 me-3 mt-5 mb-5  ">30% Off</h1>
+        <p class="card-text"></p>
+        <button class="card-text btn btn-info btn-lg  d-flex justify-center justify-items-center ms-5 me-1 mt-5 mb-5  ">Order now</button>
+    </div>
+<!--  -->
+  </div>
+</div>
+<div class="col col-1.8">
+  <div class="card" >
+    <img src="images/download (6).jfif" alt="" class="card-img-top">
+    <div class=" card-body card-img-overlay px-4 py-5 ms-3 mt-5">
+      <h1 class="card-title text-info ms-5 me-3 mt-5 mb-5  ">30% Off</h1>
+      <p class="card-text"></p>
+      <button class="card-text btn btn-info btn-lg  d-flex justify-center justify-items-center ms-5 me-1 mt-5 mb-5  ">Order now</button>
+    </div>
+  </div>
+</div>
+<div class="col col-1.8">
+  <div class="card" >
+  <img src="images/download (4).jfif" class="card-img-top bg-danger" alt="...">
+  <div class="card-img-overlay px-4 py-5 ms-3 mt-5">
+      <h1 class="card-title text-info ms-5 me-3 mt-5 mb-5  ">30% Off</h1>
+      <p class="card-text"></p>
+      <button class="card-text btn btn-info btn-lg  d-flex justify-center justify-items-center ms-5 me-1 mt-5 mb-5  ">Order now</button>
+  </div>
+</div>
+</div>
+</aside>
+<!-- card -->
+  
+  </div>
+
+
+
+
+
+<!-- navbar tabs -->
+ 
+ <nav>
+  <div class="nav nav-tabs nav-pills justify-content-center " id="nav-tab" role="tablist">
+    <button class="nav-link active" id="nav-home-tab" data-bs-toggle="tab" data-bs-target="#nav-home" type="button" role="tab" aria-controls="nav-home" aria-selected="true">Home</button>
+    <button class="nav-link" id="nav-profile-tab" data-bs-toggle="tab" data-bs-target="#nav-profile" type="button" role="tab" aria-controls="nav-profile" aria-selected="false">Profile</button>
+    <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-contact" type="button" role="tab" aria-controls="nav-contact" aria-selected="false">Contact</button>
+    <button class="nav-link" id="nav-disabled-tab" data-bs-toggle="tab" data-bs-target="#nav-disabled" type="button" role="tab" aria-controls="nav-disabled" aria-selected="false" disabled>Disabled</button>
+  </div>
+</nav >
+
+<div class="tab-content h-100 w-60 bg-danger padding-5 mt-5 mb-5 "  style="height: 600px; position:relative" id="nav-tabContent">
+  <style>
+  .navimage{
+    width:100% ;
+    height: 500px;
+    box-shadow: 2px 9px 32px gray;
+    border-radius: 10px;
+  }
+  </style>
+  <!-- tab-1 -->
+  <div class="tab-pane fade show active bg-info w-100 h-700 " id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab" tabindex="0" >
+    <div class="flex d-flex gap-5 " style="position: relative;">
+      <div class="flex-1" style="position:absolute; left: 10%;"><img src="images/download (3).jfif" width="150%" height="400px" alt="" class="navimage"></div>
+      <div class="flex-1" style="position:absolute; left: 40%;"><img src="images/download (6).jfif" width="150%" height="400px" alt="" class="navimage"></div>
+      <div class="flex-1" style="position:absolute; right:10%;"><img src="images/download (24).jfif" width="150%" height="400px" alt="" class="navimage"></div>
+    </div >
+  </div>
+  
+  <!-- tab-2 -->
+  <div class="tab-pane fade bg-info w-100 h-700" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab" tabindex="0">
+    <div class="flex d-flex gap-5" style="position: relative;">
+      <div class="flex-1" style="position:absolute; left: 10%;"><img src="images/37.jfif" width="150%" height="400px" alt="" class="navimage"></div>
+      <div class="flex-1" style="position:absolute; left: 40%;"><img src="images/38.jfif" width="150%" height="400px" alt="" class="navimage"></div>
+      <div class="flex-1" style="position:absolute; right:10%;"><img src="images/36.jfif" width="150%" height="400px" alt="" class="navimage"></div>
+    </div>
+  </div>
+
+  <!-- tab-3 -->
+  <div class="tab-pane fade bg-info w-100 h-700" id="nav-contact" role="tabpanel" aria-labelledby="nav-contact-tab" tabindex="0">Lorem ipsum dolor sit amet consectetur.</div>
+  <div class="tab-pane fade" id="nav-disabled" role="tabpanel" aria-labelledby="nav-disabled-tab" tabindex="0">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum esse, ad alias optio aut quasi perferendis veniam error consectetur. Minima sit obcaecati libero cum aut reiciendis a id exercitationem? Itaque.</div>
+</div>
+</aside>
+
+</body>
+</html>
