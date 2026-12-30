@@ -219,7 +219,7 @@
                 <div class="col-md-6 col-xl-4">
     <div class="service-card">
         <img
-            src="https://raw.githubusercontent.com/javeriamoone-creator/portfoli1/main/Screenshot_20261230-172429~2.jpg"
+            src="Screenshot_20261230-172429~2.jpg"
             class="img-fluid rounded mb-3 photo-preview"
             alt="Library Management"
             style="cursor: pointer;"
@@ -238,33 +238,8 @@
     </div>
 </div>
 
-<script>
-document.querySelectorAll('.service-card').forEach((card) => {
-    const btn = card.querySelector('.toggle-video-btn');
-    const img = card.querySelector('.photo-preview');
-    const box = card.querySelector('.video-player-box');
-    const video = card.querySelector('video');
-    if (!btn || !box || !video) return;
 
-    const toggleVideo = () => {
-        const isOpen = box.style.display === 'block';
-        if (isOpen) {
-            video.pause();
-            box.style.display = 'none';
-            if (img) img.style.display = 'block';
-            btn.textContent = 'Watch Video';
-        } else {
-            if (img) img.style.display = 'none';
-            box.style.display = 'block';
-            video.play().catch(() => {});
-            btn.textContent = 'Show Photo';
-        }
-    };
 
-    btn.addEventListener('click', toggleVideo);
-    if (img) img.addEventListener('click', toggleVideo);
-});
-                </script>
                 
                 <!--  php registration task--->
             </div>
