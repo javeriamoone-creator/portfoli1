@@ -83,9 +83,9 @@ a { text-decoration: none; }
     pointer-events: none;
 }
 
-//*image  new xode*//
+/*image  new xode*/
 
-//*.avatar {
+/*.avatar {
     width: 110px; height: 110px;
     margin: 0 auto 15px;
     border-radius: 50%;
@@ -107,7 +107,7 @@ a { text-decoration: none; }
     border-radius: 50%;
     border: 2px dashed rgba(57,181,74,.6);
     animation: spin 12s linear infinite;
-} *//
+} */
 @keyframes spin { to { transform: rotate(360deg); } }
 
 .profile h4 { font-size: 20px; font-weight: 600; margin-bottom: 2px; }
